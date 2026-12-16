@@ -10,23 +10,39 @@
 ![Languages](https://img.shields.io/badge/notes-EN%20%2B%20AR-009d9a?style=for-the-badge)
 ![License](https://img.shields.io/badge/license-CC%20BY%204.0-24a148?style=for-the-badge)
 
+[![Verify code](https://github.com/eng00abdullah/mathematics-for-machine-learning-and-data-science/actions/workflows/verify-code.yml/badge.svg)](https://github.com/eng00abdullah/mathematics-for-machine-learning-and-data-science/actions/workflows/verify-code.yml)
+
 **If these notes save you an evening of confusion, drop a star — it genuinely helps other learners find them.**
+
+[Why this repo is different](#why-this-repo-is-different) · [At a glance](#at-a-glance) · [The journey](#the-journey) · [Full index](#full-index) · [Running the code](#running-the-code) · [More of my notes](#more-of-my-notes) · [Author](#author)
 
 </div>
 
 ---
 
-## Why this repo exists
+## Why this repo is different
 
-Everyone tells you to "learn the math behind ML" and then hands you a 900-page textbook. Luis Serrano's Mathematics for Machine Learning and Data Science specialization is the friendlier path — and this repo is that whole path, written down properly:
+Everyone tells you to "learn the math behind ML" and then hands you a 900-page textbook. Luis Serrano's Mathematics for Machine Learning and Data Science specialization is the friendlier path — and this repo is that whole path, written down properly: one note per lecture, in two languages, with the math checked in code instead of just copied onto the page.
 
-| | Typical notes repo | This repo |
-|---|---|---|
-| Coverage | One course, abandoned at eigenvalues | **All 219 lectures, all 11 weeks, finished** |
-| Language | English only | **English + Arabic, identical content** |
-| Code | Copied lab solutions | **Written from scratch, output verified against the lectures** |
-| Visuals | Screenshots | **130 charts drawn and embedded where they're explained** |
-| Self-testing | None | **Cheat sheet + 14 practice questions every week** |
+| What you get | How it works here |
+|---|---|
+| **Bilingual, lecture by lecture** | Every one of the 219 lectures has an English note and an Arabic note with the same content, English technical terms kept visible — 438 lecture notes in total |
+| **Charts drawn by code** | 130 charts generated with matplotlib and embedded inline, right after the paragraph that explains them. Each week ships its `make_charts.py`, so every figure can be regenerated |
+| **Derivations done by hand, then verified** | Gaussian elimination written from scratch, PCA built manually from the covariance matrix and checked against scikit-learn, backpropagation gradients checked against finite differences — see [Proof, not promises](#proof-not-promises) |
+| **Code that has to keep running** | 11 verified `weekXX_code.py` files, and a [GitHub Actions workflow](https://github.com/eng00abdullah/mathematics-for-machine-learning-and-data-science/actions/workflows/verify-code.yml) that runs every one of them on each push and pull request |
+| **Built for self-testing** | A cheat sheet and 14 practice questions with folded answers for every week, in both languages — 154 questions to check yourself against |
+
+## At a glance
+
+<div align="center">
+
+| **219** | **3** | **11** | **130** | **11** |
+|:---:|:---:|:---:|:---:|:---:|
+| Lectures | Courses | Weeks | Charts | Verified code files |
+
+438 lecture notes (219 in English, 219 in Arabic) · a cheat sheet and 14 practice questions per week · 11 chart scripts
+
+</div>
 
 ## Who this is for
 
@@ -420,7 +436,39 @@ pip install -r requirements.txt
 python "path/to/week01_code.py"
 ```
 
-A GitHub Actions workflow runs every week code file on each push, so the numbers in the notes stay checked against code that actually runs.
+The stack is plain Python with NumPy, Matplotlib, scikit-learn and SciPy — nothing exotic to install.
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,sklearn,obsidian,github&theme=dark" alt="Python, scikit-learn, Obsidian, GitHub" />
+
+</div>
+
+A [GitHub Actions workflow](https://github.com/eng00abdullah/mathematics-for-machine-learning-and-data-science/actions/workflows/verify-code.yml) runs every week code file on each push and pull request, so a broken example cannot sit in the repo unnoticed.
+
+---
+
+## More of my notes
+
+This repo is the math foundation. These are where that math gets used:
+
+| | What it covers |
+|---|---|
+| [**IBM AI Engineering Professional Certificate**](https://github.com/eng00abdullah/IBM-AI-Engineering-Professional-Certificate) | My notes for the IBM certificate track |
+| [**Machine Learning Specialization — Andrew Ng**](https://github.com/eng00abdullah/Machine-Learning-Specialization-AndrewNg) | My notes for Andrew Ng's three-course specialization |
+| [**abdullahsiam.online**](https://abdullahsiam.online) | My portfolio and other work |
+
+## Author
+
+I'm **Abdullah Hossam Siam**, an AI student from Egypt. I write notes like these while taking a course and publish them so other students — especially Arabic speakers working through English material — can use them too. If something here helped you, or you spot a mistake, I'd genuinely like to hear about it.
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Abdullah%20Hossam%20Siam-0f62fe?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117)](https://www.linkedin.com/in/abdullah-hossam-892062344)
+[![GitHub](https://img.shields.io/badge/GitHub-eng00abdullah-8a3ffc?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117)](https://github.com/eng00abdullah)
+[![Portfolio](https://img.shields.io/badge/Portfolio-abdullahsiam.online-d02670?style=for-the-badge&logoColor=white&labelColor=0d1117)](https://abdullahsiam.online)
+
+</div>
 
 ---
 
